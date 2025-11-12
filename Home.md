@@ -16,4 +16,18 @@ Meie projekti eesmärk on luua veebileht, kuhu tudengid saavad üles laadida oma
 õppematerjale ja muid kasulikke faile erinevate ainete kohta. See oleks justkui tudengite ühine
 õppematerjalide arhiiv, kus igaüks saab jagada ja leida vajalikku infot.
 
+### Tööjaotus
+
+#### Denis 
+1.Tee lõpuni prorammerimine 
+
+#### Ander 
+1. Andmeturve
+2. Andmebaasid
+
+#### Tormi 
+1.
+
+
+
 
