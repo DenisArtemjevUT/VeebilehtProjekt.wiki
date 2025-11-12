@@ -20,13 +20,13 @@ Meie projekti eesmärk on luua veebileht, kuhu tudengid saavad üles laadida oma
 
 #### Denis 
 1. Teeb lõpuni programmerimis nuppu;
-2. Võtab 2 (kuuest) ainetest ja loob kõik vahelehed seotud nende ainetega;
+2. Võtab 2 (kuuest) ainetest (Programmeerimine 1, Programmeerimine 2) ja loob kõik vahelehed seotud nende ainetega ;
 
 #### Ander 
-1. Võtab 2 (kuuest) ainetest ja loob kõik vahelehed seotud nende ainetega
+1. Võtab 2 (kuuest) ainetest (Andmeturve, Andmebaasid) ja loob kõik vahelehed seotud nende ainetega
 
 #### Tormi 
-1. Võtab 2 (kuuest) ainetest ja loob kõik vahelehed seotud nende ainetega
+1. Võtab 2 (kuuest) ainetest (OOP, AAR) ja loob kõik vahelehed seotud nende ainetega
 
 
 
