@@ -16,17 +16,17 @@ Meie projekti eesmärk on luua veebileht, kuhu tudengid saavad üles laadida oma
 õppematerjale ja muid kasulikke faile erinevate ainete kohta. See oleks justkui tudengite ühine
 õppematerjalide arhiiv, kus igaüks saab jagada ja leida vajalikku infot.
 
-### Tööjaotus
+### Tööjaotus 1 (12.11.25-19.11.25)
 
 #### Denis 
-1.Tee lõpuni prorammerimine 
+1. Teeb lõpuni programmerimis nuppu;
+2. Võtab 2 (kuuest) ainetest ja loob kõik vahelehed seotud nende ainetega;
 
 #### Ander 
-1. Andmeturve
-2. Andmebaasid
+1. Võtab 2 (kuuest) ainetest ja loob kõik vahelehed seotud nende ainetega
 
 #### Tormi 
-1.
+1. Võtab 2 (kuuest) ainetest ja loob kõik vahelehed seotud nende ainetega
 
 
 
